@@ -1,0 +1,15 @@
+{
+	"manifest_version": 1,
+	"id": "org.joplin.paste-special-urls",
+	"app_min_version": "2.13",
+	"version": "1.0.0",
+	"name": "Paste Special URLs",
+	"description": "This plugin is for pasting formatted text and provide sub-menu options inside it to paste from user clipboard. The sub-menu will contain options for file URLs. ",
+	"author": "banan314",
+	"homepage_url": "",
+	"repository_url": "https://github.com/banan314/joplin-plugin-paste-URL-special",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {}
+}
